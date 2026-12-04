@@ -1,3 +1,14 @@
+Step 30: Ab 4 screenshots upload karo. Agar abhi tak nahi liye, to pehle lo (terminal mein ye 4 commands chalao, har ek ka alag screenshot):
+
+crontab -l
+cat ~/monitoring-project/monitor.log
+sudo ufw status
+systemctl status nginx
+
+Naam rakho: cron.png, monitor-log.png, ufw.png, nginx-recovery.png.
+
+
+
 # Linux Server Monitoring and Automation
 
 Bash scripts, cron jobs, log rotation and a firewall set up on an Ubuntu server running on AWS EC2.
