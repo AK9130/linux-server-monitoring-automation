@@ -1,0 +1,6 @@
+# Daily web backup at 02:00 UTC (07:30 IST)
+0 2 * * * /home/ubuntu/backup.sh >> /home/ubuntu/backup.log 2>&1
+
+# Disk and CPU/memory checks every 5 minutes
+*/5 * * * * /home/ubuntu/monitoring-project/disk_check.sh >> /home/ubuntu/monitoring-project/monitor.log 2>&1
+*/5 * * * * /home/ubuntu/monitoring-project/resource_check.sh >> /home/ubuntu/monitoring-project/monitor.log 2>&1
